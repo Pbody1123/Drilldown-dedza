@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Schools Map</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Schools in Selected Zone</h1>
+  <a href="index.html" class="back">⬅ Back to Zones</a>
+
+  <div id="map-container">
+    <object id="schoolsMap" data="Schools.svg" type="image/svg+xml"></object>
+  </div>
+</body>
+</html>

@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zones Map</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Click a Zone to View Schools</h1>
+  <div id="map-container">
+    <!-- Embed SVG -->
+    <object id="zonesMap" data="Zones.svg" type="image/svg+xml"></object>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
